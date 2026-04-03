@@ -1,0 +1,88 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: "inter";
+    src: url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100dvh;
+    overflow-y: hidden;
+    font-family: "inter";
+    background-color: #141414;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #1f1f1f;
+    margin: auto;
+    width: 330px;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.container img {
+    width: 30%;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.profissional {
+    font-size: 27px;
+}
+
+.location {
+    color: #c5f82a;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #333333;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.redes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 90%;
+}
+
+.redes a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    background-color: #333333;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.redes a:hover {
+    background-color: #c5f82a;
+    color: #141414;
+}
+
+
+
